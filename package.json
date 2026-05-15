@@ -1,8 +1,8 @@
 {
-  "name": "local-service-automation-recipes",
+  "name": "local-flow",
   "version": "0.1.0",
   "private": true,
-  "description": "Local-only fictional automation recipe pack for service businesses with human review gates.",
+  "description": "Draft automation recipes for local service businesses.",
   "scripts": {
     "check": "node scripts/validate.js",
     "demo:fixture": "node scripts/demo-fixture.js"
