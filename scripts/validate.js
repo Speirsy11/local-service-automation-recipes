@@ -15,6 +15,7 @@ const requiredFiles = [
   'workflows/quote-follow-up-draft.skeleton.json',
   'workflows/invoice-reminder-draft.skeleton.json',
   'package.json',
+  'scripts/demo-fixture.js',
 ];
 const requiredPhrases = [
   'local starter artifact only',
@@ -30,6 +31,8 @@ const requiredPhrases = [
   'local_skeleton_only',
   'connected_tools',
   'auto_send',
+  'demo:fixture',
+  'fictional_local_demo_only',
   'Release blockers',
   '[blocked]',
   'not reviewed',

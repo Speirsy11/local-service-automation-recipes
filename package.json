@@ -4,6 +4,7 @@
   "private": true,
   "description": "Local-only fictional automation recipe pack for service businesses with human review gates.",
   "scripts": {
-    "check": "node scripts/validate.js"
+    "check": "node scripts/validate.js",
+    "demo:fixture": "node scripts/demo-fixture.js"
   }
 }

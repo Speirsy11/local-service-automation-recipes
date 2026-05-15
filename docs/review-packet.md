@@ -21,6 +21,7 @@
 6. Review `docs/safety-checklist.md` for approval gates and release blockers.
 7. Inspect the three `workflows/*.skeleton.json` files and confirm `connected_tools` is empty and `auto_send` is false.
 8. Run `npm run check`.
+9. Run `npm run demo:fixture` and confirm the output is fictional, draft-only, and stopped before external action.
 
 ## Go / no-go criteria
 
@@ -40,4 +41,4 @@ Stop or rethink if:
 
 ## Recommended next local step
 
-Add a compact local demo script only if it remains useful. Do not connect n8n, Zapier, email, SMS, CRM, accounting, payment, or calendar systems without explicit approval.
+If more time remains, index this fourth opportunity in the portfolio or add a one-page offer snapshot. Do not connect n8n, Zapier, email, SMS, CRM, accounting, payment, or calendar systems without explicit approval.

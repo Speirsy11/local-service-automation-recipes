@@ -16,6 +16,16 @@ A fictional recipe pack for small local service businesses that want safer autom
 - `docs/review-packet.md` — review order, go/no-go criteria, and next local step.
 - `samples/fictional-service-business.md` — fictional service-business context used by the recipes.
 - `scripts/validate.js` — validates required files and guardrail language.
+- `scripts/demo-fixture.js` — prints fictional draft-only demo outputs without connecting tools.
+
+## Local verification
+
+```bash
+npm run check
+npm run demo:fixture
+```
+
+`demo:fixture` prints fictional draft-only outputs only; it does not contact anyone, connect tools, read private systems, or change records.
 
 ## Guardrails
 
