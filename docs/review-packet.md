@@ -21,9 +21,10 @@
 6. Review `docs/safety-checklist.md` for approval gates and release blockers.
 7. Review `docs/offer-snapshot.md` for local positioning and fit/poor-fit signals.
 8. Review `docs/public-safe-redaction-check.md` if considering any future public-safe prep.
-9. Inspect the three `workflows/*.skeleton.json` files and confirm `connected_tools` is empty and `auto_send` is false.
-10. Run `npm run check`.
-11. Run `npm run demo:fixture` and confirm the output is fictional, draft-only, and stopped before external action.
+9. Fill `docs/review-worksheet.md` locally if deciding whether to ask for one later approval-gated path.
+10. Inspect the three `workflows/*.skeleton.json` files and confirm `connected_tools` is empty and `auto_send` is false.
+11. Run `npm run check`.
+12. Run `npm run demo:fixture` and confirm the output is fictional, draft-only, and stopped before external action.
 
 ## Go / no-go criteria
 
@@ -43,4 +44,4 @@ Stop or rethink if:
 
 ## Recommended next local step
 
-If more time remains, add a compact comparison note against the portfolio or update portfolio evidence. Do not connect n8n, Zapier, email, SMS, CRM, accounting, payment, or calendar systems without explicit approval.
+If more time remains, add only a compact final decision note or update portfolio evidence. Do not connect n8n, Zapier, email, SMS, CRM, accounting, payment, or calendar systems without explicit approval.
