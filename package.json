@@ -1,0 +1,9 @@
+{
+  "name": "local-service-automation-recipes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-only fictional automation recipe pack for service businesses with human review gates.",
+  "scripts": {
+    "check": "node scripts/validate.js"
+  }
+}
