@@ -19,7 +19,8 @@
 4. Review `recipes/quote-follow-up-draft.md`.
 5. Review `recipes/invoice-reminder-draft.md`.
 6. Review `docs/safety-checklist.md` for approval gates and release blockers.
-7. Run `npm run check`.
+7. Inspect the three `workflows/*.skeleton.json` files and confirm `connected_tools` is empty and `auto_send` is false.
+8. Run `npm run check`.
 
 ## Go / no-go criteria
 
@@ -39,4 +40,4 @@ Stop or rethink if:
 
 ## Recommended next local step
 
-Add fictional JSON skeletons for the three recipes only if they remain useful. Do not connect n8n, Zapier, email, SMS, CRM, accounting, payment, or calendar systems without explicit approval.
+Add a compact local demo script only if it remains useful. Do not connect n8n, Zapier, email, SMS, CRM, accounting, payment, or calendar systems without explicit approval.

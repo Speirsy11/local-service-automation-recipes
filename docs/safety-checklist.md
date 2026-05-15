@@ -2,6 +2,13 @@
 
 > Local checklist only. This is not approval to deploy automations, connect tools, contact anyone, or process real customer data.
 
+## Local skeleton checks
+
+- [ ] Every `workflows/*.skeleton.json` file has `connected_tools: []`.
+- [ ] Every skeleton has `auto_send: false`.
+- [ ] Every skeleton has `human_review_required: true`.
+- [ ] Every skeleton uses fictional/sample data only.
+
 ## Required before any real workflow later
 
 - [ ] Charlie approved the exact recipe, tool, account, and data boundary.

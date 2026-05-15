@@ -1,0 +1,36 @@
+{
+  "name": "fictional-quote-follow-up-draft-only",
+  "status": "local_skeleton_only",
+  "connected_tools": [],
+  "data_boundary": "fictional quote status notes only",
+  "human_review_required": true,
+  "auto_send": false,
+  "steps": [
+    {
+      "id": "sample_quote_status",
+      "type": "manual_sample",
+      "description": "Use fictional quote status notes from the recipe."
+    },
+    {
+      "id": "draft_subject",
+      "type": "draft_text",
+      "description": "Suggest a non-final follow-up subject line."
+    },
+    {
+      "id": "draft_message",
+      "type": "draft_text",
+      "description": "Draft a polite follow-up message for human review."
+    },
+    {
+      "id": "stop_before_send",
+      "type": "approval_gate",
+      "description": "Stop before sending, scheduling, discounting, promising availability, or updating quote status."
+    }
+  ],
+  "blocked_without_explicit_approval": [
+    "sending or scheduling a message",
+    "reading email, CRM, quoting software, or customer records",
+    "applying discounts or pricing changes",
+    "making promises about availability, price, safety, or completion date"
+  ]
+}

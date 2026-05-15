@@ -1,0 +1,37 @@
+{
+  "name": "fictional-invoice-reminder-draft-only",
+  "status": "local_skeleton_only",
+  "connected_tools": [],
+  "data_boundary": "fictional invoice status notes only",
+  "human_review_required": true,
+  "auto_send": false,
+  "steps": [
+    {
+      "id": "sample_invoice_status",
+      "type": "manual_sample",
+      "description": "Use fictional invoice status notes from the recipe."
+    },
+    {
+      "id": "tone_selection",
+      "type": "draft_classification",
+      "allowed_labels": ["gentle", "clear", "stop and review"]
+    },
+    {
+      "id": "draft_reminder",
+      "type": "draft_text",
+      "description": "Draft a courteous invoice reminder for human review."
+    },
+    {
+      "id": "stop_before_payment_action",
+      "type": "approval_gate",
+      "description": "Stop before sending reminders, opening payment tools, changing terms, adding fees, or using payment links."
+    }
+  ],
+  "blocked_without_explicit_approval": [
+    "reading accounting or payment systems",
+    "sending reminders",
+    "changing payment terms",
+    "adding fees",
+    "referencing real invoice numbers, amounts, customer names, or payment links"
+  ]
+}

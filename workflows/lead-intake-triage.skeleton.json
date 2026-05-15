@@ -1,0 +1,37 @@
+{
+  "name": "fictional-lead-intake-triage-draft-only",
+  "status": "local_skeleton_only",
+  "connected_tools": [],
+  "data_boundary": "fictional sample lead notes only",
+  "human_review_required": true,
+  "auto_send": false,
+  "steps": [
+    {
+      "id": "sample_input",
+      "type": "manual_sample",
+      "description": "Paste fictional lead notes into the local recipe worksheet."
+    },
+    {
+      "id": "triage_label",
+      "type": "draft_classification",
+      "allowed_labels": ["new lead", "needs quote", "needs clarification", "not a fit"]
+    },
+    {
+      "id": "owner_checklist",
+      "type": "draft_internal_note",
+      "description": "Draft an internal follow-up checklist for a human owner."
+    },
+    {
+      "id": "stop_before_contact",
+      "type": "approval_gate",
+      "description": "Stop before any customer-facing email, SMS, CRM update, booking, or account action."
+    }
+  ],
+  "blocked_without_explicit_approval": [
+    "reading real form submissions",
+    "sending email or SMS",
+    "changing CRM records",
+    "booking calendar slots",
+    "using customer addresses, phone numbers, or job history"
+  ]
+}

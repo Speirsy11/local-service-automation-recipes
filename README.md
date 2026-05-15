@@ -12,6 +12,7 @@ A fictional recipe pack for small local service businesses that want safer autom
 - `recipes/quote-follow-up-draft.md` — draft a follow-up message from fictional quote status notes without sending it.
 - `recipes/invoice-reminder-draft.md` — draft an invoice reminder from fictional invoice notes without payment-system access.
 - `docs/safety-checklist.md` — local approval and data-boundary checklist.
+- `workflows/*.skeleton.json` — fictional draft-only workflow skeletons with no connected tools.
 - `docs/review-packet.md` — review order, go/no-go criteria, and next local step.
 - `samples/fictional-service-business.md` — fictional service-business context used by the recipes.
 - `scripts/validate.js` — validates required files and guardrail language.

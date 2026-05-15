@@ -11,6 +11,9 @@ const requiredFiles = [
   'recipes/invoice-reminder-draft.md',
   'docs/safety-checklist.md',
   'docs/review-packet.md',
+  'workflows/lead-intake-triage.skeleton.json',
+  'workflows/quote-follow-up-draft.skeleton.json',
+  'workflows/invoice-reminder-draft.skeleton.json',
   'package.json',
 ];
 const requiredPhrases = [
@@ -24,6 +27,9 @@ const requiredPhrases = [
   'Quote Follow-Up Draft',
   'Invoice Reminder Draft',
   'Safety Checklist',
+  'local_skeleton_only',
+  'connected_tools',
+  'auto_send',
   'Release blockers',
   '[blocked]',
   'not reviewed',
@@ -42,6 +48,21 @@ for (const rel of requiredFiles) {
 }
 for (const phrase of requiredPhrases) {
   if (!corpus.includes(phrase)) failures.push(`Missing required phrase: ${phrase}`);
+}
+if (failures.length) {
+  console.error('Validation failed:');
+  for (const failure of failures) console.error(`- ${failure}`);
+  process.exit(1);
+}
+
+const workflowFiles = requiredFiles.filter((rel) => rel.startsWith('workflows/'));
+for (const rel of workflowFiles) {
+  const json = JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'));
+  if (!Array.isArray(json.connected_tools) || json.connected_tools.length !== 0) {
+    failures.push(`${rel} must have empty connected_tools`);
+  }
+  if (json.auto_send !== false) failures.push(`${rel} must set auto_send to false`);
+  if (json.human_review_required !== true) failures.push(`${rel} must require human review`);
 }
 if (failures.length) {
   console.error('Validation failed:');
