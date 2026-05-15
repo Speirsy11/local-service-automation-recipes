@@ -14,6 +14,7 @@ A fictional recipe pack for small local service businesses that want safer autom
 - `docs/safety-checklist.md` — local approval and data-boundary checklist.
 - `workflows/*.skeleton.json` — fictional draft-only workflow skeletons with no connected tools.
 - `docs/review-packet.md` — review order, go/no-go criteria, and next local step.
+- `docs/offer-snapshot.md` — local positioning draft for possible future packaging.
 - `samples/fictional-service-business.md` — fictional service-business context used by the recipes.
 - `scripts/validate.js` — validates required files and guardrail language.
 - `scripts/demo-fixture.js` — prints fictional draft-only demo outputs without connecting tools.
